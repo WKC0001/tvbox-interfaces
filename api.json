@@ -1,0 +1,184 @@
+{
+  "sites": [
+    {
+      "key": "tp_01",
+      "name": "家用接口",
+      "type": 1,
+      "api": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "tp_02",
+      "name": "欧歌接口",
+      "type": 1,
+      "api": "https://play.iptv365.org/欧歌/api.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "tp_03",
+      "name": "TH接口·GYCK",
+      "type": 1,
+      "api": "http://ztha.top/TVBox/GYCK.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "tp_04",
+      "name": "TH接口·thdjk",
+      "type": 1,
+      "api": "http://ztha.top/TVBox/thdjk.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "tp_05",
+      "name": "饭太硬接口",
+      "type": 1,
+      "api": "http://www.饭太硬.net/tv",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "tp_06",
+      "name": "王二小接口",
+      "type": 1,
+      "api": "https://9280.kstore.vip/newwex.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "tp_07",
+      "name": "菜妮丝接口",
+      "type": 1,
+      "api": "https://0.wudaozhe.net/tvbox/菜妮丝.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "tp_08",
+      "name": "南风接口",
+      "type": 1,
+      "api": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "tp_09",
+      "name": "俊哥接口",
+      "type": 1,
+      "api": "http://home.jundie.top:81/top98.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "tp_10",
+      "name": "小盒接口",
+      "type": 1,
+      "api": "http://xhztv.top/4k.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "tp_11",
+      "name": "坤哥接口",
+      "type": 1,
+      "api": "https://jihulab.com/kgsp/tv/raw/box/666.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "tp_12",
+      "name": "茄子库接口",
+      "type": 1,
+      "api": "https://700sjro44343.vicp.fun/eggp/qzku/tv.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "tp_13",
+      "name": "可乐接口",
+      "type": 1,
+      "api": "https://jihulab.com/e8/4k/-/raw/master/kele.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "tp_14",
+      "name": "香雅情接口",
+      "type": 1,
+      "api": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "tp_15",
+      "name": "摸魚接口",
+      "type": 1,
+      "api": "http://www.y456y.com",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "tp_16",
+      "name": "OK接口",
+      "type": 1,
+      "api": "https://raw.liucn.cc/box/m.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "tp_17",
+      "name": "码点接口·多仓",
+      "type": 1,
+      "api": "https://bitbucket.org/apei583/ysc/raw/main/yingshicangduocang.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "tp_18",
+      "name": "凯弟接口·多仓",
+      "type": 1,
+      "api": "https://jihulab.com/jyqhkd1/jk/-/raw/main/8.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "tp_19",
+      "name": "五月天接口·多仓",
+      "type": 1,
+      "api": "https://cccimg.com/down.php/33c22b45fa8db8a828af2077b92b8cb7.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
+      "key": "tp_20",
+      "name": "多多接口·多仓",
+      "type": 1,
+      "api": "https://gitlab.com/dokiss/tvbox/-/raw/main/%E5%9C%A5%E5%BF%88.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0
+    }
+  ]
+}
